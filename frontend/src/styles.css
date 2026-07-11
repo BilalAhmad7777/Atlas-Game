@@ -1,0 +1,57 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+.app {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+h1 { font-size: 2rem; margin-bottom: 4px; letter-spacing: 2px; }
+.tagline { color: #94a3b8; font-size: 0.9rem; margin-bottom: 30px; }
+
+.start-panel { display: flex; flex-direction: column; gap: 12px; align-items: center; }
+.start-panel select {
+  padding: 8px 14px; border-radius: 6px; border: 1px solid #334155;
+  background: #1e293b; color: #e2e8f0;
+}
+.start-panel button, .move-form button, .again-btn {
+  padding: 10px 24px; border-radius: 6px; border: none; cursor: pointer;
+  background: #6366f1; color: white; font-weight: 600;
+}
+.start-panel button:hover, .move-form button:hover, .again-btn:hover { background: #4f46e5; }
+.start-panel button:disabled, .move-form button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.hud {
+  display: flex; justify-content: space-between; margin-bottom: 16px; font-size: 0.9rem; color: #94a3b8;
+}
+.timer { font-weight: 700; font-size: 1.1rem; color: #4ade80; }
+.timer.danger { color: #f87171; }
+
+.chain {
+  display: flex; flex-wrap: wrap; gap: 8px; justify-content: center;
+  margin-bottom: 20px; min-height: 80px;
+}
+.chain-item {
+  padding: 8px 14px; border-radius: 20px; font-size: 0.9rem; background: #1e293b;
+}
+.chain-item.you { background: #312e81; border: 1px solid #6366f1; }
+.chain-item.ai { background: #1e293b; border: 1px solid #334155; }
+.chain-item.thinking { opacity: 0.6; font-style: italic; }
+
+.move-form { display: flex; gap: 10px; justify-content: center; margin-bottom: 12px; }
+.move-form input {
+  flex: 1; max-width: 280px; padding: 10px 14px; border-radius: 6px;
+  border: 1px solid #334155; background: #1e293b; color: #e2e8f0; font-size: 1rem;
+}
+
+.error { color: #f87171; font-size: 0.9rem; }
+.result { font-size: 1.1rem; font-weight: 600; margin: 16px 0; }
+.result.win { color: #4ade80; }
+.result.lose { color: #f87171; }
